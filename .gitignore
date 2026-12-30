@@ -1,0 +1,28 @@
+# Configuracoes locais e credenciais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporarios do Python
+__pycache__/
+*.pyc
+.venv/
+
+# Configuracoes do VS Code
+.vscode/
+
+# Bases geradas pelos scripts
+*.parquet
+*.parquet.tmp
+
+# Pastas de processamento
+ons_mensal_compacto/
+ons_adicionais_partes/
+
+# Controle incremental
+manifesto_incremental.json
+*.json.tmp
+
+# Arquivos compactados
+*.7z
+*.zip
